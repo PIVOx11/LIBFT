@@ -29,6 +29,7 @@ static int	count_digit(int n)
 		nb /= 10;
 		count++;
 	}
+	
 	return (count);
 }
 
