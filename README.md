@@ -2,7 +2,7 @@
 
 # 🧠 Description
 
-**Libft** is your very first custom C library.  
+**Libft** is my first custom C library.  
 The goal of this project is to recreate a set of standard C library functions and extend them with additional utility functions.
 
 This project teaches:
